@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gabrieltanigutiadv.com.br/sitemap.xml
